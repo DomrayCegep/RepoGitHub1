@@ -1,0 +1,24 @@
+﻿<Window x:Class="BancDeTestWpf.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:BancDeTestWpf"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid RenderTransformOrigin="0.502,0.504" Margin="0,0,30,-6">
+        <Label Content="Banc de test de la classe de gestion des dates " HorizontalAlignment="Center" Margin="0,10,0,0" Height="40" Width="705" VerticalAlignment="Top" FontSize="22"/>
+        <TextBox Name="txtJour" HorizontalAlignment="Left" Margin="55,104,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="120"/>
+        <TextBox Name="txtMois" HorizontalAlignment="Left" Margin="195,104,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="120"/>
+        <TextBox Name="txtAnnee" HorizontalAlignment="Center" Margin="0,104,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="120"/>
+        <Label Content="Jour" HorizontalAlignment="Left" Height="26" Margin="55,73,0,0" VerticalAlignment="Top" Width="120"/>
+        <Label Content="Annee" HorizontalAlignment="Center" Height="26" Margin="0,73,0,0" VerticalAlignment="Top" Width="120"/>
+        <Label Content="Mois" HorizontalAlignment="Left" Height="26" Margin="195,73,0,0" VerticalAlignment="Top" Width="120"/>
+        <Button Content="Lancer le test" HorizontalAlignment="Left" Margin="512,104,0,0" VerticalAlignment="Top" Width="100" Click="Button_Click"/>
+        <Label Content="No jour de l'année" HorizontalAlignment="Left" Height="26" Margin="55,166,0,0" VerticalAlignment="Top" Width="174"/>
+        <TextBox x:Name="txtNbJourAnnee" HorizontalAlignment="Left" Margin="195,166,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="120"/>
+        <Label Content="Annee Bissextile?" HorizontalAlignment="Left" Height="26" Margin="55,200,0,0" VerticalAlignment="Top" Width="174"/>
+        <TextBox x:Name="txtAnneeBissextile" HorizontalAlignment="Left" Margin="195,204,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="120"/>
+
+    </Grid>
+</Window>
