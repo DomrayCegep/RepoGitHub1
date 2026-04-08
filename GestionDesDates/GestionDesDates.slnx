@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="BancDeTestManuel/BancDeTestManuel.csproj" Id="a63dc5fd-b0ff-4478-a67f-c9e4946d4416" />
+  <Project Path="BancDeTestWpf/BancDeTestWpf.csproj" Id="6763632a-061f-4ccd-b5a5-2d6a3808de92" />
+  <Project Path="GestionDesDates/GestionDesDates.csproj" />
+  <Project Path="TestsAutomatiqueGDate/TestsAutomatiquesGDate.csproj" />
+  <Project Path="TestsManuelsGDates/TestsManuelsGDates.csproj" />
+</Solution>
